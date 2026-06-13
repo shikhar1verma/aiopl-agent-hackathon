@@ -18,3 +18,11 @@ aio-harness = "aio_agent_harness.cli:main"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[dependency-groups]
+eval = [
+    "deepeval>=4.0.6",
+    "inspect-ai>=0.3.239",
+    "langchain-community<0.4",
+    "ragas>=0.4.3",
+]
